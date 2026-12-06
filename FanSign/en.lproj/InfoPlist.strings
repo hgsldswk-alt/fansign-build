@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Fan Sign Maker";
+"NSPhotoLibraryAddUsageDescription" = "Save your exported fan sign images to Photos.";
+"NSCameraUsageDescription" = "Scan a shared style QR code to preview it.";
